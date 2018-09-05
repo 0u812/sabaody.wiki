@@ -3,3 +3,7 @@ ES:
 ```
 sudo sysctl -w vm.max_map_count=262144
 ```
+* Run with env vars:
+```
+ES_HEAP_SIZE=4g MAX_LOCKED_MEMORY=unlimited bin/elasticsearch
+```
